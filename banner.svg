@@ -35,3 +35,4 @@
 <text x="560" y="238" font-size="14" fill="#94a3b8">CS Student  |  Karachi, Pakistan</text></g>
 <rect x="560" y="250" width="0" height="4" rx="2" fill="url(#gold)"><animate attributeName="width" from="0" to="110" dur="1.2s" begin="1s" fill="freeze"/></rect>
 </svg>
+
