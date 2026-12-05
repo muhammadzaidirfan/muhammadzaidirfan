@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Muhammad Zaid, Web Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#16193a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<radialGradient id="orb" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.45"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<clipPath id="c0"><rect x="58" y="84" height="22" width="0"><animate attributeName="width" from="0" to="167.6" dur="0.8s" begin="0.6s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="58" y="106" height="22" width="0"><animate attributeName="width" from="0" to="209.6" dur="0.8s" begin="1.55s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="58" y="128" height="22" width="0"><animate attributeName="width" from="0" to="159.2" dur="0.8s" begin="2.5s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="58" y="150" height="22" width="0"><animate attributeName="width" from="0" to="268.4" dur="0.8s" begin="3.45s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="58" y="172" height="22" width="0"><animate attributeName="width" from="0" to="218.0" dur="0.8s" begin="4.4s" fill="freeze"/></rect></clipPath>
+<clipPath id="c5"><rect x="58" y="194" height="22" width="0"><animate attributeName="width" from="0" to="260.0" dur="0.8s" begin="5.35s" fill="freeze"/></rect></clipPath>
+<clipPath id="c6"><rect x="58" y="216" height="22" width="0"><animate attributeName="width" from="0" to="24.8" dur="0.8s" begin="6.3s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>.m{font-family:"Courier New",Consolas,monospace;font-size:14px}.t{font-family:"Segoe UI",Arial,sans-serif}</style>
+<rect width="900" height="300" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="898" height="298" rx="17" fill="none" stroke="#fbbf24" stroke-opacity="0.25"/>
+<circle cx="760" cy="120" r="170" fill="url(#orb)"><animate attributeName="r" values="160;185;160" dur="6s" repeatCount="indefinite"/></circle>
+<g fill="#fde68a"><circle cx="540" cy="28" r="1.6"><animate attributeName="opacity" values="1;0.1;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="860" cy="46" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="610" cy="276" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="840" cy="262" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></circle></g>
+<rect x="36" y="36" width="480" height="228" rx="12" fill="#0b1226" stroke="#334155"/>
+<path d="M36 48a12 12 0 0 1 12-12h456a12 12 0 0 1 12 12v22H36z" fill="#111a33"/>
+<circle cx="58" cy="53" r="5.5" fill="#f87171"/><circle cx="77" cy="53" r="5.5" fill="#fbbf24"/><circle cx="96" cy="53" r="5.5" fill="#4ade80"/>
+<text x="122" y="57" class="t" font-size="12" fill="#94a3b8">zaid.js</text>
+<text x="60" y="100" clip-path="url(#c0)" class="m"><tspan fill="#fbbf24">const&#160;</tspan><tspan fill="#e2e8f0">developer&#160;</tspan><tspan fill="#64748b">=&#160;{</tspan></text>
+<text x="60" y="122" clip-path="url(#c1)" class="m"><tspan fill="#e2e8f0">&#160;&#160;name:&#160;</tspan><tspan fill="#7dd3fc">&quot;Muhammad&#160;Zaid&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+<text x="60" y="144" clip-path="url(#c2)" class="m"><tspan fill="#e2e8f0">&#160;&#160;city:&#160;</tspan><tspan fill="#7dd3fc">&quot;Karachi&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+<text x="60" y="166" clip-path="url(#c3)" class="m"><tspan fill="#e2e8f0">&#160;&#160;stack:&#160;</tspan><tspan fill="#7dd3fc">[&quot;HTML&quot;,&#160;&quot;CSS&quot;,&#160;&quot;JS&quot;]</tspan><tspan fill="#64748b">,</tspan></text>
+<text x="60" y="188" clip-path="url(#c4)" class="m"><tspan fill="#e2e8f0">&#160;&#160;learning:&#160;</tspan><tspan fill="#7dd3fc">&quot;JavaScript&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+<text x="60" y="210" clip-path="url(#c5)" class="m"><tspan fill="#e2e8f0">&#160;&#160;status:&#160;</tspan><tspan fill="#7dd3fc">&quot;building&#160;in&#160;public&quot;</tspan></text>
+<text x="60" y="232" clip-path="url(#c6)" class="m"><tspan fill="#64748b">};</tspan></text>
+<rect x="79.8" y="219" width="8" height="17" fill="#fbbf24" opacity="0"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="7.4s" repeatCount="indefinite"/></rect>
+<g class="t" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.3s" fill="freeze"/>
+<text x="560" y="128" font-size="44" font-weight="800" fill="#f8fafc">Muhammad</text>
+<text x="560" y="182" font-size="56" font-weight="800" fill="url(#gold)">Zaid</text>
+<text x="560" y="214" font-size="18" fill="#e2e8f0">Web Developer</text>
+<text x="560" y="238" font-size="14" fill="#94a3b8">CS Student  |  Karachi, Pakistan</text></g>
+<rect x="560" y="250" width="0" height="4" rx="2" fill="url(#gold)"><animate attributeName="width" from="0" to="110" dur="1.2s" begin="1s" fill="freeze"/></rect>
+</svg>
