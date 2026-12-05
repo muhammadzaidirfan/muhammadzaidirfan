@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/muhammadzaidirfan/muhammadzaidirfan/main/banner.svg" width="100%" alt="Muhammad Zaid - Web Developer" />
 
-> 👋 Salaam! I’m **Zaid**, a Computer Science student from Karachi who loves turning ideas into clean, working websites. Right now I’m learning JavaScript and sharing my progress here.
+> 👋 Hello! I’m **Muhammad Zaid**, a Computer Science student from Karachi who loves turning ideas into clean, working websites. Right now I’m learning JavaScript and sharing my progress here.
 
 ## 👤 Dev Card
 
