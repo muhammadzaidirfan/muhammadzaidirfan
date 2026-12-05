@@ -1,135 +1,94 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/muhammadzaidirfan/muhammadzaidirfan/main/banner.svg" width="100%" alt="Muhammad Zaid - Web Developer" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:991b1b,100:f97316&height=240&section=header&text=Muhammad%20Zaid&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=20&descColor=ffedd5" width="100%" alt="banner" />
+> 👋 Salaam! I’m **Zaid**, a Computer Science student from Karachi who loves turning ideas into clean, working websites. Right now I’m learning JavaScript and sharing my progress here.
 
-<a href="https://muhammadzaidraza.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=fb923c&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Muhammad+Zaid;%24+status+%E2%86%92+building+in+public;%24+goal+%E2%86%92+Software+Developer;%24+git+commit+-m+%22keep+learning%22" alt="terminal typing" />
-</a>
+## 🪪 Dev Card
 
-<br/>
+| | |
+|---|---|
+| 📍 **City** | Karachi, Pakistan |
+| 🎓 **Studying** | Computer Science |
+| 🌱 **Learning** | JavaScript (deep dive) |
+| 🎯 **Goal** | Professional software developer |
+| 📫 **Email** | muhammadzaidraza26@gmail.com |
+| 🌐 **Portfolio** | [muhammadzaidraza.netlify.app](https://muhammadzaidraza.netlify.app) |
 
-<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Visitors&color=dc2626&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/muhammadzaidirfan?style=for-the-badge&logo=github&color=7f1d1d" alt="followers" />
-<img src="https://img.shields.io/badge/Karachi-Pakistan%20%F0%9F%87%B5%F0%9F%87%B0-f97316?style=for-the-badge" alt="location" />
+## 🧰 Toolbox
 
-</div>
+<table>
+<tr>
+<td align="center" width="50%"><b>Using every day</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,netlify&theme=dark&perline=4" alt="current skills" /></td>
+<td align="center" width="50%"><b>Next on my list</b><br/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,ts&theme=dark&perline=4" alt="next skills" /></td>
+</tr>
+</table>
 
----
+## 🚀 Selected Work
 
-## ⚡ Right Now
+<table>
+<tr>
+<td width="33%" valign="top">
 
-| 🔨 Building | 📚 Learning | 🎯 Goal |
-|:---:|:---:|:---:|
-| Modern, responsive websites | JavaScript (deep dive) | Become a professional software developer |
-
----
-
-## 👨‍💻 About Me
-
-```js
-const developer = {
-  name: "Muhammad Zaid",
-  from: "Karachi, Pakistan 🇵🇰",
-  studying: "Computer Science",
-  loves: ["clean UI", "problem solving", "shipping projects"],
-  motto: "Ideas become real, one commit at a time."
-};
-
-while (alive) {
-  eat(); sleep(); code(); repeat();
-}
-```
-
----
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,netlify&theme=dark" alt="skills" />
-
-</div>
-
----
-
-## 🗺️ Learning Roadmap
-
-- [x] HTML and CSS
-- [x] Git and GitHub
-- [x] Deploy websites on Netlify
-- [ ] JavaScript (in progress 🚧)
-- [ ] React
-- [ ] Node.js and databases
-- [ ] First internship 🎓
-
----
-
-## 🚀 Projects
-
-<details open>
-<summary><b>🌐 Portfolio Website</b></summary>
-<br/>
-
+### 🌐 Portfolio
 A creative portfolio showcasing my skills, projects and passion for development.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://muhammadzaidraza.netlify.app)
+[**Open site ➜**](https://muhammadzaidraza.netlify.app)
 
-</details>
+</td>
+<td width="33%" valign="top">
 
-<details open>
-<summary><b>📣 Positivus</b></summary>
-<br/>
-
+### 📣 Positivus
 A modern digital marketing website designed for impactful branding and business growth.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://positivusmarketing.netlify.app)
+[**Open site ➜**](https://positivusmarketing.netlify.app)
 
-</details>
+</td>
+<td width="33%" valign="top">
 
-<details open>
-<summary><b>🍛 Bombay Food Store</b></summary>
-<br/>
-
+### 🍛 Bombay Food Store
 Authentic flavors brought to life with a vibrant, modern food website.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://bombayfoodstore.netlify.app)
+[**Open site ➜**](https://bombayfoodstore.netlify.app)
 
-</details>
+</td>
+</tr>
+</table>
 
----
+## 🧭 My Journey
 
-## 📊 GitHub Activity
+```mermaid
+flowchart LR
+    A[HTML + CSS] --> B[Git + GitHub]
+    B --> C[Deploy on Netlify]
+    C --> D[JavaScript 🚧]
+    D --> E[React]
+    E --> F[Node.js]
+    F --> G[Internship 🎯]
+    classDef done fill:#fbbf24,stroke:#b45309,color:#0b1226;
+    classDef now fill:#0b1226,stroke:#fbbf24,color:#fde68a,stroke-width:3px;
+    classDef next fill:#e2e8f0,stroke:#94a3b8,color:#334155;
+    class A,B,C done
+    class D now
+    class E,F,G next
+```
+
+## 🔥 Streak
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=radical&hide_border=true" alt="streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&background=0b1226&ring=fbbf24&fire=f59e0b&currStreakNum=fde68a&sideNums=fde68a&currStreakLabel=fbbf24&sideLabels=cbd5e1&dates=94a3b8&stroke=1e293b&hide_border=true" alt="streak" />
 
 </div>
 
----
+## 💌 Let’s Talk
 
-## 💬 Quote of the Moment
+Have an idea, a project or an opportunity? I’d love to hear from you.
+
+| 📧 Email | 💼 LinkedIn | 🌐 Portfolio |
+|:---:|:---:|:---:|
+| [muhammadzaidraza26@gmail.com](mailto:muhammadzaidraza26@gmail.com) | [muhammadzaidirfan](https://www.linkedin.com/in/muhammadzaidirfan) | [muhammadzaidraza.netlify.app](https://muhammadzaidraza.netlify.app) |
 
 <div align="center">
 
 *“First, solve the problem. Then, write the code.”*
-
-</div>
-
----
-
-## 🤝 Let’s Build Something Together
-
-<div align="center">
-
-Have an idea, a project or an opportunity? Say hello 👋
-
-<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/muhammadzaidirfan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-7f1d1d?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:0a0a0a&height=110&section=footer" width="100%" alt="footer" />
 
 </div>
