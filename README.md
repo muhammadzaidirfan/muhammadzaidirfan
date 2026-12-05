@@ -1,81 +1,144 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,50:e879a8,100:8b5cf6&height=200&section=header&text=Muhammad%20Zaid&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=18" width="100%" alt="banner" />
-
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:022c22,50:059669,100:34d399&height=230&section=header&text=Muhammad%20Zaid&fontSize=54&fontColor=ecfdf5&fontAlignY=42&desc=%7B%20build%3A%20web%20%7C%20learn%3A%20JavaScript%20%7C%20city%3A%20Karachi%20%7D&descAlignY=64&descSize=18" width="100%" alt="banner" />
+
 <a href="https://muhammadzaidraza.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Aspiring+Software+Developer;Turning+Ideas+Into+Code;Always+Learning%2C+Always+Building" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Muhammad+Zaid;%24+status+%E2%86%92+building+in+public;%24+goal+%E2%86%92+Software+Developer;%24+git+commit+-m+%22keep+learning%22" alt="terminal typing" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Profile%20views&color=8b5cf6&style=flat-square" alt="views" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Visitors&color=059669&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/github/followers/muhammadzaidirfan?style=for-the-badge&logo=github&color=065f46" alt="followers" />
+<img src="https://img.shields.io/badge/Karachi-Pakistan%20%F0%9F%87%B5%F0%9F%87%B0-10b981?style=for-the-badge" alt="location" />
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## ⚡ Right Now
 
-```yaml
-name: Muhammad Zaid
-location: Karachi, Pakistan
-role: Aspiring Software Developer
-studying: Computer Science
-focus: [Web Development, JavaScript, Modern UI]
-learning: JavaScript (deep dive)
-contact: muhammadzaidraza26@gmail.com
-portfolio: https://muhammadzaidraza.netlify.app
+| 🔨 Building | 📚 Learning | 🎯 Goal |
+|:---:|:---:|:---:|
+| Modern, responsive websites | JavaScript (deep dive) | Become a professional software developer |
+
+---
+
+## 👨‍💻 About Me
+
+```js
+const developer = {
+  name: "Muhammad Zaid",
+  from: "Karachi, Pakistan 🇵🇰",
+  studying: "Computer Science",
+  loves: ["clean UI", "problem solving", "shipping projects"],
+  motto: "Ideas become real, one commit at a time."
+};
+
+while (alive) {
+  eat(); sleep(); code(); repeat();
+}
 ```
 
 ---
 
-## 🛠 Tech Stack
+## 🧰 Tech Stack
 
-### 🎨 Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<div align="center">
 
-### ⚙️ Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,netlify&theme=dark" alt="skills" />
 
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+</div>
+
+---
+
+## 🗺️ Learning Roadmap
+
+- [x] HTML and CSS
+- [x] Git and GitHub
+- [x] Deploy websites on Netlify
+- [ ] JavaScript (in progress 🚧)
+- [ ] React
+- [ ] Node.js and databases
+- [ ] First internship 🎓
 
 ---
 
 ## 🚀 Projects
 
-| Project | Description | Link |
-|---|---|---|
-| **Portfolio Website** | A creative portfolio showcasing my skills, projects and passion for development. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://muhammadzaidraza.netlify.app) |
-| **Positivus** | A modern digital marketing website designed for impactful branding and business growth. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://positivusmarketing.netlify.app) |
-| **Bombay Food Store** | Authentic flavors brought to life with a vibrant, modern food website. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://bombayfoodstore.netlify.app) |
+<details open>
+<summary><b>🌐 Portfolio Website</b></summary>
+<br/>
+
+A creative portfolio showcasing my skills, projects and passion for development.
+
+[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://muhammadzaidraza.netlify.app)
+
+</details>
+
+<details open>
+<summary><b>📣 Positivus</b></summary>
+<br/>
+
+A modern digital marketing website designed for impactful branding and business growth.
+
+[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://positivusmarketing.netlify.app)
+
+</details>
+
+<details open>
+<summary><b>🍛 Bombay Food Store</b></summary>
+<br/>
+
+Authentic flavors brought to life with a vibrant, modern food website.
+
+[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://bombayfoodstore.netlify.app)
+
+</details>
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=dracula&hide_border=true" alt="streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadzaidirfan&show_icons=true&theme=merko&hide_border=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadzaidirfan&layout=compact&theme=merko&hide_border=true" alt="languages" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadzaidirfan&show_icons=true&theme=dracula&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadzaidirfan&layout=compact&theme=dracula&hide_border=true" alt="languages" />
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=merko&hide_border=true" alt="streak" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=muhammadzaidirfan&theme=matrix&no-frame=true&row=1&column=7" alt="trophies" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 💬 Quote of the Moment
 
 <div align="center">
 
-<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FB923C?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/muhammadzaidirfan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="random dev quote" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:e879a8,100:fb923c&height=120&section=footer" width="100%" alt="footer" />
+---
+
+## 🤝 Let’s Build Something Together
+
+<div align="center">
+
+Have an idea, a project or an opportunity? Say hello 👋
+
+<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/muhammadzaidirfan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-065f46?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:022c22&height=110&section=footer" width="100%" alt="footer" />
+
+</div>
