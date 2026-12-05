@@ -1,92 +1,81 @@
-# ✨ Muhammad Zaid Raza
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,50:e879a8,100:8b5cf6&height=200&section=header&text=Muhammad%20Zaid&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=18" width="100%" alt="banner" />
 
-\<div align="center">
+<div align="center">
 
-# ⚡ CREATIVE WEB DESIGNER
+<a href="https://muhammadzaidraza.netlify.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Aspiring+Software+Developer;Turning+Ideas+Into+Code;Always+Learning%2C+Always+Building" alt="typing" />
+</a>
 
-### Front-End Developer | UI Enthusiast | Future Software Engineer
+<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Profile%20views&color=8b5cf6&style=flat-square" alt="views" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Designing+Modern+Web+Experiences;Building+Creative+Digital+Solutions;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Designing+Modern+Web+Experiences;Building+Creative+Digital+Solutions;Turning+Ideas+Into+Reality)" alt="Typing SVG" />
-
-\<br/>
-
-\<a href="[https://muhammadzaidraza.netlify.app/](https://muhammadzaidraza.netlify.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/PORTFOLIO-00F7FF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/PORTFOLIO-00F7FF?style=for-the-badge\&logo=vercel\&logoColor=black)" />
-\</a>
-\<a href="[https://github.com/muhammad-zaid-raza](https://github.com/muhammad-zaid-raza)">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 🧑‍💻 About Me
 
-I'm a passionate Web Designer and Computer Science student who loves creating visually stunning, responsive, and user-friendly websites.
-
-- 🎨 Focused on modern UI and web design.
-- 💻 Building responsive and interactive websites.
-- 🚀 Exploring new technologies and development techniques.
-- 🌱 Continuously improving my coding skills.
-- 🎯 Working towards becoming a Full-Stack Developer.
-
----
-
-## ⚡ TECH STACK
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,vscode,github,git](https://skillicons.dev/icons?i=html,css,js,vscode,github,git)" />
-
-\</div>
+```yaml
+name: Muhammad Zaid
+location: Karachi, Pakistan
+role: Aspiring Software Developer
+studying: Computer Science
+focus: [Web Development, JavaScript, Modern UI]
+learning: JavaScript (deep dive)
+contact: muhammadzaidraza26@gmail.com
+portfolio: https://muhammadzaidraza.netlify.app
+```
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🛠 Tech Stack
 
-| Project              | Description                      | Live Preview                                     |
-| -------------------- | -------------------------------- | ------------------------------------------------ |
-| 🌐 Portfolio         | My personal creative portfolio   | [Visit](https://muhammadzaidraza.netlify.app/)   |
-| 📈 Positivus         | Modern digital marketing website | [Visit](https://positivusmarketing.netlify.app/) |
-| 🍛 Bombay Food Store | Authentic food-inspired website  | [Visit](https://bombayfoodstore.netlify.app/)    |
+### 🎨 Frontend
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
----
+### ⚙️ Backend
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## 📊 GITHUB STATISTICS
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=muhammad-zaid-raza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF](https://github-readme-stats.vercel.app/api?username=muhammad-zaid-raza\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00F7FF\&icon_color=00F7FF)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad-zaid-raza&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad-zaid-raza\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00F7FF)" />
-
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=muhammad-zaid-raza&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF](https://github-readme-streak-stats.herokuapp.com/?user=muhammad-zaid-raza\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00F7FF\&fire=00F7FF\&currStreakLabel=00F7FF)" />
-
-\</div>
+### 🧰 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🚀 Projects
 
-\<div align="center">
-
-\<a href="[https://muhammadzaidraza.netlify.app/](https://muhammadzaidraza.netlify.app/)"> \<img src="[https://img.shields.io/badge/WEBSITE-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/WEBSITE-00F7FF?style=for-the-badge\&logo=googlechrome\&logoColor=black)" /> \</a>
-
-\<a href="[https://github.com/muhammad-zaid-raza](https://github.com/muhammad-zaid-raza)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:muhammadzaidraza26\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\</div>
+| Project | Description | Link |
+|---|---|---|
+| **Portfolio Website** | A creative portfolio showcasing my skills, projects and passion for development. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://muhammadzaidraza.netlify.app) |
+| **Positivus** | A modern digital marketing website designed for impactful branding and business growth. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://positivusmarketing.netlify.app) |
+| **Bombay Food Store** | Authentic flavors brought to life with a vibrant, modern food website. | [![Live](https://img.shields.io/badge/Visit-Live-8b5cf6?style=flat-square)](https://bombayfoodstore.netlify.app) |
 
 ---
 
-\<div align="center">
+## 📊 GitHub Activity
 
-### 💎 DESIGN WITH CREATIVITY. CODE WITH PASSION.
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00F7FF\&height=100\&section=footer)" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=dracula&hide_border=true" alt="streak" />
 
-**Thanks for visiting my profile! ⭐**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadzaidirfan&show_icons=true&theme=dracula&hide_border=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadzaidirfan&layout=compact&theme=dracula&hide_border=true" alt="languages" />
 
-\</div>
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FB923C?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/muhammadzaidirfan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:e879a8,100:fb923c&height=120&section=footer" width="100%" alt="footer" />
