@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:10b981&height=240&section=header&text=Muhammad%20Zaid&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=20&descColor=ecfdf5" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:991b1b,100:f97316&height=240&section=header&text=Muhammad%20Zaid&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=20&descColor=ffedd5" width="100%" alt="banner" />
 
 <a href="https://muhammadzaidraza.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Muhammad+Zaid;%24+status+%E2%86%92+building+in+public;%24+goal+%E2%86%92+Software+Developer;%24+git+commit+-m+%22keep+learning%22" alt="terminal typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=fb923c&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Muhammad+Zaid;%24+status+%E2%86%92+building+in+public;%24+goal+%E2%86%92+Software+Developer;%24+git+commit+-m+%22keep+learning%22" alt="terminal typing" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Visitors&color=059669&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/muhammadzaidirfan?style=for-the-badge&logo=github&color=065f46" alt="followers" />
-<img src="https://img.shields.io/badge/Karachi-Pakistan%20%F0%9F%87%B5%F0%9F%87%B0-10b981?style=for-the-badge" alt="location" />
+<img src="https://komarev.com/ghpvc/?username=muhammadzaidirfan&label=Visitors&color=dc2626&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/github/followers/muhammadzaidirfan?style=for-the-badge&logo=github&color=7f1d1d" alt="followers" />
+<img src="https://img.shields.io/badge/Karachi-Pakistan%20%F0%9F%87%B5%F0%9F%87%B0-f97316?style=for-the-badge" alt="location" />
 
 </div>
 
@@ -72,7 +72,7 @@ while (alive) {
 
 A creative portfolio showcasing my skills, projects and passion for development.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://muhammadzaidraza.netlify.app)
+[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://muhammadzaidraza.netlify.app)
 
 </details>
 
@@ -82,7 +82,7 @@ A creative portfolio showcasing my skills, projects and passion for development.
 
 A modern digital marketing website designed for impactful branding and business growth.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://positivusmarketing.netlify.app)
+[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://positivusmarketing.netlify.app)
 
 </details>
 
@@ -92,7 +92,7 @@ A modern digital marketing website designed for impactful branding and business 
 
 Authentic flavors brought to life with a vibrant, modern food website.
 
-[![Live](https://img.shields.io/badge/Open-Live%20Site-10b981?style=for-the-badge)](https://bombayfoodstore.netlify.app)
+[![Live](https://img.shields.io/badge/Open-Live%20Site-f97316?style=for-the-badge)](https://bombayfoodstore.netlify.app)
 
 </details>
 
@@ -102,7 +102,7 @@ Authentic flavors brought to life with a vibrant, modern food website.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=merko&hide_border=true" alt="streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=radical&hide_border=true" alt="streak" />
 
 </div>
 
@@ -124,12 +124,12 @@ Authentic flavors brought to life with a vibrant, modern food website.
 
 Have an idea, a project or an opportunity? Say hello 👋
 
-<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:muhammadzaidraza26@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/muhammadzaidirfan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-065f46?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://muhammadzaidraza.netlify.app"><img src="https://img.shields.io/badge/Portfolio-7f1d1d?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:022c22&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:0a0a0a&height=110&section=footer" width="100%" alt="footer" />
 
 </div>
