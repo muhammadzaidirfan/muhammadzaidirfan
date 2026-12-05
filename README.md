@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:022c22,50:059669,100:34d399&height=230&section=header&text=Muhammad%20Zaid&fontSize=54&fontColor=ecfdf5&fontAlignY=42&desc=%7B%20build%3A%20web%20%7C%20learn%3A%20JavaScript%20%7C%20city%3A%20Karachi%20%7D&descAlignY=64&descSize=18" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:10b981&height=240&section=header&text=Muhammad%20Zaid&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20CS%20Student%20%7C%20Karachi&descAlignY=58&descSize=20&descColor=ecfdf5" width="100%" alt="banner" />
 
 <a href="https://muhammadzaidraza.netlify.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Muhammad+Zaid;%24+status+%E2%86%92+building+in+public;%24+goal+%E2%86%92+Software+Developer;%24+git+commit+-m+%22keep+learning%22" alt="terminal typing" />
@@ -98,20 +98,11 @@ Authentic flavors brought to life with a vibrant, modern food website.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadzaidirfan&show_icons=true&theme=merko&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadzaidirfan&layout=compact&theme=merko&hide_border=true" alt="languages" />
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadzaidirfan&theme=merko&hide_border=true" alt="streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=muhammadzaidirfan&theme=matrix&no-frame=true&row=1&column=7" alt="trophies" />
 
 </div>
 
@@ -121,7 +112,7 @@ Authentic flavors brought to life with a vibrant, modern food website.
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="random dev quote" />
+*“First, solve the problem. Then, write the code.”*
 
 </div>
 
